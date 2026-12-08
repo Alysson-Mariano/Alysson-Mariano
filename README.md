@@ -31,13 +31,13 @@ Gosto de aprender colocando a mão na massa, desenvolvendo projetos práticos e 
 
 ---
 
-## 🌟 Projeto em destaque
-
 ### 🌿 Portal Saberes Ancestrais
 
-Plataforma web desenvolvida com o objetivo de preservar e divulgar a cultura indígena da Comunidade Raposa I, em Roraima.
+Projeto acadêmico desenvolvido em equipe, no contexto dos cursos de Análise e Desenvolvimento de Sistemas e Turismo, com o objetivo de preservar e divulgar a cultura indígena da Comunidade Raposa I, em Roraima.
 
-**O que foi desenvolvido:**
+**Minha participação:** desenvolvimento e colaboração na construção da aplicação web, trabalhando com tecnologias frontend e backend.
+
+**Funcionalidades do projeto:**
 - Interface responsiva e interativa.
 - Painel administrativo para gerenciamento de conteúdo.
 - Integração com backend e banco de dados.
@@ -49,7 +49,6 @@ Plataforma web desenvolvida com o objetivo de preservar e divulgar a cultura ind
 🔗 [Ver repositório](https://github.com/Alysson-Mariano/portal-saberes-ancestrais-redesign)
 
 🌐 [Acessar aplicação](https://portal-saberes-ancestrais-redesign.vercel.app/)
-
 ---
 
 ## 🎯 Atualmente
