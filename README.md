@@ -49,6 +49,7 @@ Projeto acadêmico desenvolvido em equipe, no contexto dos cursos de Análise e 
 🔗 [Ver repositório](https://github.com/Alysson-Mariano/portal-saberes-ancestrais-redesign)
 
 🌐 [Acessar aplicação](https://portal-saberes-ancestrais-redesign.vercel.app/)
+
 ---
 
 ## 🎯 Atualmente
