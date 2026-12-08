@@ -62,13 +62,6 @@ Projeto acadêmico desenvolvido em equipe, no contexto dos cursos de Análise e 
 
 ---
 
-## 📊 GitHub
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=Alysson-Mariano&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Alysson-Mariano&layout=compact&theme=tokyonight&hide_border=true)
-
----
 
 ## 📫 Vamos nos conectar?
 
