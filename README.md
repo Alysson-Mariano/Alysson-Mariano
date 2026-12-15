@@ -1,4 +1,4 @@
-# 👋 Olá! Eu sou Alisson Mariano
+# 👋 Olá! Eu sou Alysson Mariano
 
 ### 💻 Desenvolvedor Full Stack em formação | Estudante de ADS
 
